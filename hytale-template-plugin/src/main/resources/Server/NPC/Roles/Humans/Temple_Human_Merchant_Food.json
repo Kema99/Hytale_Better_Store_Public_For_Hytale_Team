@@ -1,0 +1,19 @@
+{
+  "Type": "Variant",
+  "Reference": "Custom_Merchant",
+  "Modify": {
+    "Invulnerable": true,
+    "MemoriesNameOverride": "Kweebec_Rootling",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    },
+    "ShopId": "Human_Merchant_Food",
+    "Appearance": "Temple_Human_Merchant_Food"
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Temple_Human_Merchant_Food.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

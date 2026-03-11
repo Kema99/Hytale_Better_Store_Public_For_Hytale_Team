@@ -1,0 +1,6 @@
+$C = "../Common.ui";
+
+Group {
+  Anchor: (Width: 10, Height: 44);
+  Background: #0d1218(0);
+}

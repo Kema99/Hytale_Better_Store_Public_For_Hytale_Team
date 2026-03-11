@@ -1,0 +1,19 @@
+{
+  "Type": "Variant",
+  "Reference": "Custom_Merchant",
+  "Modify": {
+    "Invulnerable": true,
+    "MemoriesNameOverride": "Kweebec_Rootling",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    },
+    "ShopId": "Kweebec_Merchant_Potions",
+    "Appearance": "Temple_Kweebec_Merchant_Potions"
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Kweebec_Merchant_Potions.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

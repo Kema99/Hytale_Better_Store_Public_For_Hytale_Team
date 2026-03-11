@@ -1,0 +1,127 @@
+{
+  "missions": [
+
+    {
+      "id": "mission_kweebec_wood_01",
+      "name": "Sacred Timber",
+      "description": "Deliver wood logs to help reinforce the Kweebec Temple structures.",
+      "completed": false,
+      "active": true,
+      "accepted": false,
+
+      "inputItems": [
+        {
+          "id": "Wood_Ash_Trunk",
+          "quantity": 100
+        },
+        {
+          "id": "Wood_Birch_Trunk",
+          "quantity": 50
+        }
+      ],
+
+      "outputItems": [
+        {
+          "id": "Ingredient_Bar_Copper",
+          "quantity": 12
+        },
+        {
+          "id": "Ingredient_Bar_Iron",
+          "quantity": 5
+        }
+      ]
+    },
+
+    {
+      "id": "mission_kweebec_fiber_01",
+      "name": "Temple Bindings",
+      "description": "Collect plant fibers used for ritual bindings and repairs.",
+      "completed": false,
+      "active": true,
+      "accepted": false,
+
+      "inputItems": [
+        {
+          "id": "Ingredient_Fibre",
+          "quantity": 200
+        }
+      ],
+
+      "outputItems": [
+        {
+          "id": "Food_Bread",
+          "quantity": 20
+        }
+      ]
+    },
+
+    {
+      "id": "mission_kweebec_bones_01",
+      "name": "Forest Remains",
+      "description": "Bring 60 bone fragments for crafting primitive tools and charms.",
+      "completed": false,
+      "active": true,
+      "accepted": false,
+
+      "inputItems": [
+        {
+          "id": "Ingredient_Bone_Fragment",
+          "quantity": 20
+        }
+      ],
+
+      "outputItems": [
+        {
+          "id": "Weapon_Sword_Bone",
+          "quantity": 1
+        }
+      ]
+    },
+
+    {
+      "id": "mission_kweebec_mushroom_01",
+      "name": "Healing Spores",
+      "description": "Gather common forest mushrooms for basic temple remedies.",
+      "completed": false,
+      "active": true,
+      "accepted": false,
+
+      "inputItems": [
+        {
+          "id": "Plant_Crop_Mushroom_Common_Brown",
+          "quantity": 15
+        }
+      ],
+
+      "outputItems": [
+        {
+          "id": "Potion_Health_Lesser",
+          "quantity": 3
+        }
+      ]
+    },
+
+    {
+      "id": "mission_kweebec_stone_01",
+      "name": "Stone Offering",
+      "description": "Deliver 35 basic stone blocks for altar restoration.",
+      "completed": false,
+      "active": true,
+      "accepted": false,
+
+      "inputItems": [
+        {
+          "id": "Rubble_Stone",
+          "quantity": 35
+        }
+      ],
+
+      "outputItems": [
+        {
+          "id": "Weapon_Arrow_Iron",
+          "quantity": 40
+        }
+      ]
+    }
+  ]
+}

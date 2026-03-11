@@ -1,0 +1,298 @@
+{
+  "DisplayNameKey": "Kweebec Merchant Blocks",
+  "RefreshInterval": {
+    "Days": 1
+  },
+  "RestockHour": 6,
+  "TradeSlots": [
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Stone",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 25
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Soil_Dirt",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 25
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Soil_Dirt_Burnt",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 25
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Soil_Dirt_Cold",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 25
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Soil_Sand",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 25
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Sandstone_Red",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Sandstone",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Sandstone_White",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Marble",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 25
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Calcite_Brick",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Gold_Brick",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Ledge_Brick",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Lime_Brick",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Peach_Brick",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Quartzite",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Shale",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Slate",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 999
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rock_Volcanic",
+          "Quantity": 50
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Life_Essence",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 999
+      }
+    }
+  ]
+}
+

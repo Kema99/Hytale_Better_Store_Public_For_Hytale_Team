@@ -1,0 +1,22 @@
+{
+  "Identifier": "better-store-trigger",
+  "Group": "com.example",
+  "Name": "BetterStoreTrigger",
+  "Version": "1.0.0",
+  "Description": "This Mod Add new trades, traders and economy to Hytale",
+  "Main": "com.example.TemplatePlugin.Main",
+  "Authors": [
+    {
+      "Name": "Romulo",
+      "Email": "romangomezdd@gmail.com",
+      "Url": ""
+    }
+  ],
+  "Website": "",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true,
+  "SubPlugins": []
+}

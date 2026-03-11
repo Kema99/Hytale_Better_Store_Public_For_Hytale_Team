@@ -1,0 +1,5 @@
+$C = "../Common.ui";
+Group #MissionGroup{
+  LayoutMode: Center;
+  Padding: (Full: 3);
+ }

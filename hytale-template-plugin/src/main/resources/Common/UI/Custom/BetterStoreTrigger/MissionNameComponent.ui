@@ -1,0 +1,9 @@
+$C = "../Common.ui";
+
+$C.@SecondaryTextButton {
+  @Text = "Mission Name";
+  Disabled: true;
+  Anchor: (Height: 40, Width: 250);
+  Padding: (Left: 8, Right: 8);
+
+}

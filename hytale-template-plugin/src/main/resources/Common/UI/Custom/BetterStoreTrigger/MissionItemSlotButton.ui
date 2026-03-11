@@ -1,0 +1,10 @@
+$C = "../Common.ui";
+ItemSlotButton {
+  Anchor: (Width: 64, Height: 64);
+  ItemSlot #ItemSlot{
+    ShowQualityBackground: true;
+    ShowQuantity: true;
+    ItemId: "Tool_Pickaxe_Crude";
+    Quantity: 5;
+  }
+}

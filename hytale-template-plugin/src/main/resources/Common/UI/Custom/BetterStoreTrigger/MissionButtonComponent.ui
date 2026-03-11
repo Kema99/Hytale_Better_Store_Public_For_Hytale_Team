@@ -1,0 +1,7 @@
+$C = "../Common.ui";
+
+$C.@TextButton {
+  @Text = "Info";
+  Anchor: (Height: 40, Width: 125);
+  Disabled: false;
+}

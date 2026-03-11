@@ -1,0 +1,18 @@
+{
+  "Type": "Variant",
+  "Reference": "Custom_Mission_Entity",
+  "Modify": {
+    "Invulnerable": true,
+    "MemoriesNameOverride": "Kweebec_Rootling",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    },
+    "Appearance": "Temple_Human_Fighter_2"
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Temple_Human_Fighter_Quests_2.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "Parent": "Player",
+  "Model": "Characters/Player.blockymodel",
+  "EyeHeight": 1.5,
+  "DefaultAttachments": [
+    {
+      "Model": "Characters/Haircuts/SuperShort.blockymodel",
+      "Texture": "Characters/Haircuts/SuperShort_Greyscale.png",
+      "GradientSet": "Hair",
+      "GradientId": "Grey",
+      "Weight": 5
+    },
+    {
+      "Model": "Characters/Body_Attachments/Eyes/Eyes.blockymodel",
+      "Texture": "Characters/Body_Attachments/Eyes/Eyes_Textures/Almond_Greyscale.png",
+      "GradientSet": "Eyes_Gradient",
+      "GradientId": "Blue"
+    },
+    {
+      "Model": "Cosmetics/Pants/Skater_Shorts.blockymodel",
+      "Texture": "Cosmetics/Pants/Skater_Shorts_Textures/Skater_Shorts_Chunky.png",
+      "GradientSet": "Fantasy_Cotton",
+      "GradientId": "Blue"
+    },
+    {
+      "Model": "Cosmetics/Undertops/Tshirt.blockymodel",
+      "Texture": "Cosmetics/Undertops/Tshirt_Textures/BeltShirt_Greyscale.png",
+      "GradientSet": "Fantasy_Cotton",
+      "GradientId": "Blue"
+    },
+    {
+      "Model": "Cosmetics/Shoes/Shoes.blockymodel",
+      "Texture": "Cosmetics/Shoes/Shoes_Textures/Shoes_Buckle_Greyscale.png",
+      "GradientSet": "Fantasy_Cotton",
+      "GradientId": "Blue"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Mouths/Mouth1.blockymodel",
+      "Texture": "Characters/Body_Attachments/Mouths/Mouth1_Textures/Default_Greyscale.png",
+      "GradientSet": "Skin",
+      "GradientId": "06"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Ears/Ears1.blockymodel",
+      "Texture": "Characters/Body_Attachments/Ears/Ears1_Textures/2.png"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Eyebrows/Eyebrows_Medium.blockymodel",
+      "Texture": "Characters/Body_Attachments/Eyebrows/Plucked_Greyscale.png",
+      "GradientId": "Black",
+      "GradientSet": "Hair"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Faces/Player_Face_Detached.blockymodel",
+      "Texture": "Characters/Body_Attachments/Faces/Faces_Detached_Textures/Older_Face2.png",
+      "GradientSet": "Skin",
+      "GradientId": "01"
+    },
+    {
+      "Model": "Items/Weapons/Staff/Crystal_Ice.blockymodel",
+      "Texture": "Items/Weapons/Staff/Crystal_Ice_Texture.png"
+    }
+  ]
+}

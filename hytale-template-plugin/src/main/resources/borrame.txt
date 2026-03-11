@@ -1,0 +1,33 @@
+Group{
+        LayoutMode: Center;
+        Padding: (Full: 8);
+
+          $C.@TextButton #Previous {
+            @Text = "Previous";
+            Anchor: (Width: 100, Height: 44);
+            Style: @PaginationButton
+          }
+
+          Group {
+            Anchor: (Width: 5, Height: 44);
+            Background: #0d1218(0);
+          }
+
+          Label {
+            Text: "1";
+            Anchor: (Height: 44, Width: 30);
+            Background: #0d1218(0.5);
+            Style: (FontSize: 12, TextColor: #ffffff, HorizontalAlignment: Center, VerticalAlignment: Center, RenderBold: true);
+          }
+
+          Group {
+            Anchor: (Width: 5, Height: 44);
+            Background: #0d1218(0);
+          }
+
+          $C.@TextButton #Next {
+            @Text = "Next";
+            Anchor: (Width: 100, Height: 44);
+            Style: @PaginationButton
+          }
+      }

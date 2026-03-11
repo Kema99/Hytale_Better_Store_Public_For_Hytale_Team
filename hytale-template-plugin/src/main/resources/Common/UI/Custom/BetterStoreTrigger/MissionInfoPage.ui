@@ -1,0 +1,94 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {}
+
+$C.@DecoratedContainer {
+  Anchor: (Width: 1250, Height: 300);
+Group {
+  Background: #141c26(0.95);
+  LayoutMode: Top;
+  Padding: (Full: 20);
+
+Label {
+      Text: "Mission Info";
+      Anchor: (Height: 30);
+      Style: (FontSize: 24, TextColor: #ffffff, HorizontalAlignment: Center, RenderBold: true);
+    }
+
+    Group { Anchor: (Height: 20); }
+    Group{
+      LayoutMode: Top;
+      Background: #0d1218(0.5);
+      Padding: (Full: 8);
+      Group {
+        LayoutMode: Center;
+        Padding: (Top: 10);
+        Label #MissionName{
+          Text: "Name";
+          Background: #0d1218(0.5);
+          Anchor: (Height: 44, Width: 250);
+          Style: (FontSize: 18, TextColor: #ffffff, HorizontalAlignment: Center, VerticalAlignment: Center, RenderBold: true);
+        }
+        Group {
+          Anchor: (Width: 10, Height: 44);
+          Background: #0d1218(0);
+        }
+        Label #MissionDescription {
+          Text: "Description";
+          Background: #0d1218(0.5);
+          Anchor: (Height: 44, Width: 810);
+          Style: (FontSize: 18, TextColor: #ffffff, VerticalAlignment: Center, RenderBold: false);
+        }
+      }
+  Group{
+    LayoutMode: Center;
+    Label {
+      Text: "Objetives";
+      Anchor: (Height: 44);
+      Style: (FontSize: 20, TextColor: #ffffff, HorizontalAlignment: Center, VerticalAlignment: Center, RenderBold: true);
+    }
+    Group { Anchor: (Height: 44, Width: 10); Background: #0d1218(0);}
+      Group #InputList{
+        LayoutMode: Center;
+      }
+      Group { Anchor: (Height: 44, Width: 25); Background: #0d1218(0);}
+      Label {
+        Text: "Rewards";
+        Anchor: (Height: 44);
+        Style: (FontSize: 20, TextColor: #ffffff, HorizontalAlignment: Center, VerticalAlignment: Center, RenderBold: true);
+      }
+      Group { Anchor: (Height: 44, Width: 10); Background: #0d1218(0);}
+      Group #OutputList{
+        LayoutMode: Center;
+
+      }
+      }
+      Group { Anchor: (Height: 10); }
+      Group{
+        LayoutMode: Center;
+        Padding: (Full: 10);
+
+        $C.@TextButton #Accept {
+          @Text = "Accept";
+          Anchor: (Width: 125, Height: 44);
+        }
+        Group {
+          Anchor: (Width: 10, Height: 44);
+          Background: #141c26(0.95);
+        }
+        $C.@TextButton #Claim {
+          @Text = "Claim";
+          Anchor: (Width: 125, Height: 44);
+        }
+        Group {
+          Anchor: (Width: 10, Height: 44);
+          Background: #141c26(0.95);
+        }
+        $C.@TextButton #Exit {
+          @Text = "Exit";
+          Anchor: (Width: 100, Height: 44);
+        }
+      }
+  }
+}
+}

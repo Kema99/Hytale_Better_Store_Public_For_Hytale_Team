@@ -1,0 +1,11 @@
+@NormalButton = TextButtonStyle(
+  Default: (Background: #0d1218(0.5), LabelStyle: (FontSize: 18, TextColor: #ffffff, VerticalAlignment: Center, RenderBold: false))
+);
+
+@BlueButton = TextButtonStyle(
+  Default: (Background: #2563EB(0.5), LabelStyle: (FontSize: 18, TextColor: #ffffff, VerticalAlignment: Center, RenderBold: false))
+);
+
+@GreenButton = TextButtonStyle(
+  Default: (Background: #16A34A(0.5), LabelStyle: (FontSize: 18, TextColor: #ffffff, VerticalAlignment: Center, RenderBold: false))
+);

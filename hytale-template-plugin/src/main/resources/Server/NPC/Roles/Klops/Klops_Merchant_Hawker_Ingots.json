@@ -1,0 +1,19 @@
+{
+  "Type": "Variant",
+  "Reference": "Custom_Merchant",
+  "Modify": {
+    "Invulnerable": false,
+    "MemoriesNameOverride": "Kweebec_Rootling",
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    },
+    "ShopId": "Klops_Merchant_Hawker_Ingots",
+    "Appearance": "Klops_Merchant"
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Klops_Merchant_Hawker_Ingots.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}
